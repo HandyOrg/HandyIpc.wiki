@@ -20,7 +20,7 @@ public interface IContract : IOther, ... // HI002, remove all interfaces here
 
 ## HI003
 
-Events are not allowed to have return values
+Standard event declarations should be used
 
 # Warning Messages
 
@@ -39,9 +39,5 @@ public interface IContract
 ```
 
 ## HI101
-
-Standard event declarations should be used
-
-## HI102
 
 This interface contains members that are not supported
