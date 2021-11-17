@@ -20,7 +20,11 @@ public interface IContract : IOther, ... // HI002, remove all interfaces here
 
 ## HI003
 
-Standard event declarations should be used
+Standard event declarations must be used
+
+## HI004
+
+This interface contains members that are not supported
 
 # Warning Messages
 
@@ -37,7 +41,3 @@ public interface IContract
     // HI100, an empty interface, or one that does not contain any methods or events
 }
 ```
-
-## HI101
-
-This interface contains members that are not supported
